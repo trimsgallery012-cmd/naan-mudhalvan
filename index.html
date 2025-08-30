@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harshini J — Cybersecurity Portfolio</title>
+  <meta name="description" content="Digital portfolio of Harshini J — B.Sc CS, KPR College of Arts Science and Research. Aspiring Cybersecurity Professional." />
+  <meta name="keywords" content="Harshini J, cybersecurity, portfolio, B.Sc CS, KPR College, web security, network security" />
+  <meta property="og:title" content="Harshini J — Cybersecurity Portfolio" />
+  <meta property="og:description" content="Projects, skills, and achievements of Harshini J — Cybersecurity." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&q=80&auto=format&fit=crop" />
+  <meta name="theme-color" content="#0f172a" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc',
+              400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca',
+              800: '#3730a3', 900: '#312e81'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Smooth scroll */
+    html { scroll-behavior: smooth; }
+    /* Subtle animated grid background */
+    .grid-bg {
+      background-image: linear-gradient(rgba(99,102,241,0.08) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(99,102,241,0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%236366f1' d='M8 20a4 4 0 014-4h40a4 4 0 014 4v24a4 4 0 01-4 4H12a4 4 0 01-4-4z'/%3E%3Cpath fill='%23fff' d='M20 24h24v4H20zm0 12h24v4H20z'/%3E%3C/svg%3E" />
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-primary-500/30">
+  <!-- Header / Nav -->
+  <header class="sticky top-0 z-50 bg-slate-950/70 backdrop-blur border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <a href="#home" class="font-semibold tracking-tight text-white">Harshini<span class="text-primary-400">.J</span></a>
+        <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+          <a href="#about" class="hover:text-white">About</a>
+          <a href="#skills" class="hover:text-white">Skills</a>
+          <a href="#projects" class="hover:text-white">Projects</a>
+          <a href="#certs" class="hover:text-white">Certifications</a>
+          <a href="#education" class="hover:text-white">Education</a>
+          <a href="#contact" class="hover:text-white">Contact</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <button id="themeToggle" aria-label="Toggle dark mode" class="rounded-xl p-2 border border-white/10 hover:border-white/20">
+            <!-- moon/sun icon via inline SVG -->
+            <svg id="moonIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+              <path d="M21.752 15.002A9.718 9.718 0 0112.998 22C7.476 22 3 17.523 3 12a9.998 9.998 0 0111.657-9.858.75.75 0 01.185 1.38A7.498 7.498 0 0012 20.5c3.205 0 5.938-1.997 7.007-4.815a.75.75 0 01.745-.683z"/>
+            </svg>
+            <svg id="sunIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 hidden">
+              <path d="M12 18a6 6 0 100-12 6 6 0 000 12zm-1-16h2v3h-2V2zm0 17h2v3h-2v-3zM2 11h3v2H2v-2zm17 0h3v2h-3v-2zM4.222 4.222l2.122 2.121L5.05 7.637 2.929 5.515 4.222 4.222zm14.728 14.728l2.121 2.121-1.293 1.293-2.121-2.121 1.293-1.293zM18.95 5.05l2.121-2.121 1.293 1.293-2.121 2.121-1.293-1.293zM5.05 18.95l-2.121 2.121-1.293-1.293 2.121-2.121 1.293 1.293z"/>
+            </svg>
+          </button>
+          <a href="#contact" class="hidden sm:inline-flex bg-primary-600 hover:bg-primary-500 text-white text-sm px-4 py-2 rounded-xl shadow-lg shadow-primary-600/20">Hire Me</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative grid-bg">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(99,102,241,0.15),transparent_60%)]"></div>
+    <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-24">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="text-primary-300 font-medium">Aspiring Cybersecurity Professional</p>
+          <h1 class="mt-3 text-4xl md:text-6xl font-extrabold leading-tight">
+            Hi, I'm <span class="text-primary-400">Harshini J</span>
+          </h1>
+          <p class="mt-4 text-slate-300 max-w-xl">B.Sc Computer Science at KPR College of Arts Science and Research. I love making systems safer—web apps, networks, and data. I explore threats, write secure code, and turn findings into clear, actionable fixes.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#projects" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/10">View Projects</a>
+            <a href="mailto:harshini@example.com" class="px-5 py-3 rounded-xl bg-primary-600 hover:bg-primary-500">Contact Me</a>
+            <a href="./Harshini_J_Resume.pdf" class="px-5 py-3 rounded-xl border border-white/10 hover:border-white/20">Download Resume</a>
+          </div>
+          <div class="mt-6 flex items-center gap-5 text-slate-400">
+            <a href="https://www.linkedin.com/" class="hover:text-white" aria-label="LinkedIn">LinkedIn</a>
+            <a href="https://github.com/" class="hover:text-white" aria-label="GitHub">GitHub</a>
+            <a href="https://tryhackme.com/" class="hover:text-white" aria-label="TryHackMe">TryHackMe</a>
+          </div>
+        </div>
+        <div class="relative">
+          <img alt="Cybersecurity abstract" class="rounded-2xl w-full h-auto shadow-2xl shadow-primary-900/20 ring-1 ring-white/10" src="https://images.unsplash.com/photo-1556157382-97eda2d62296?w=1200&q=80&auto=format&fit=crop"/>
+          <div class="absolute -bottom-4 -left-4 bg-slate-900/80 border border-white/10 rounded-2xl p-4 backdrop-blur hidden md:flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl bg-primary-600/20 flex items-center justify-center">🔐</div>
+            <div>
+              <p class="text-sm text-slate-300">Focus</p>
+              <p class="font-semibold">Web & Network Security</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 md:py-24 border-t border-white/5">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid md:grid-cols-3 gap-10">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold">About Me</h2>
+          <p class="mt-3 text-slate-300">I'm a B.Sc CS student passionate about defending applications and users. I enjoy breaking things ethically to make them stronger—capturing packets with Wireshark, mapping attack surfaces with Nmap, and hardening code with secure patterns.</p>
+        </div>
+        <div class="md:col-span-2 grid sm:grid-cols-2 gap-6">
+          <div class="p-5 rounded-2xl border border-white/10 bg-white/5">
+            <h3 class="font-semibold">What I Do</h3>
+            <ul class="mt-2 list-disc list-inside text-slate-300 text-sm space-y-1">
+              <li>Secure web development (OWASP Top 10 awareness)</li>
+              <li>Vulnerability assessment & reporting</li>
+              <li>Network traffic analysis & basic incident triage</li>
+              <li>Automation with Python & Bash</li>
+            </ul>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-white/5">
+            <h3 class="font-semibold">Tools</h3>
+            <p class="mt-2 text-slate-300 text-sm">Wireshark, Burp Suite (Community), Nmap, OWASP ZAP, Metasploit (lab only), Git, Linux, Docker, Splunk (student)</p>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-white/5">
+            <h3 class="font-semibold">Interests</h3>
+            <p class="mt-2 text-slate-300 text-sm">Threat modeling, phishing detection, secure coding, SOC workflows, CTFs.</p>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-white/5">
+            <h3 class="font-semibold">Currently Learning</h3>
+            <p class="mt-2 text-slate-300 text-sm">Web app pentesting basics, cloud security fundamentals, log analysis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-16 md:py-24 border-t border-white/5">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-bold">Skills</h2>
+      <div class="mt-8 grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <!-- Skill cards -->
+        <div class="p-5 rounded-2xl border border-white/10 bg-gradient-to-b from-white/10 to-transparent">
+          <h3 class="font-semibold">Web Security</h3>
+          <p class="mt-2 text-sm text-slate-300">XSS, SQLi, CSRF basics, input validation, auth/session best practices.</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-white/10 bg-gradient-to-b from-white/10 to-transparent">
+          <h3 class="font-semibold">Network & OS</h3>
+          <p class="mt-2 text-sm text-slate-300">TCP/IP fundamentals, Linux hardening basics, firewall rules, SSH.</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-white/10 bg-gradient-to-b from-white/10 to-transparent">
+          <h3 class="font-semibold">Programming</h3>
+          <p class="mt-2 text-sm text-slate-300">Python, Bash, Java basics. Writing small tools and scripts.</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-white/10 bg-gradient-to-b from-white/10 to-transparent">
+          <h3 class="font-semibold">Analysis</h3>
+          <p class="mt-2 text-sm text-slate-300">Log parsing, simple SIEM queries, packet capture analysis.</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-white/10 bg-gradient-to-b from-white/10 to-transparent">
+          <h3 class="font-semibold">Documentation</h3>
+          <p class="mt-2 text-sm text-slate-300">Clear, concise reports with steps to reproduce and fix.</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-white/10 bg-gradient-to-b from-white/10 to-transparent">
+          <h3 class="font-semibold">Soft Skills</h3>
+          <p class="mt-2 text-sm text-slate-300">Teamwork, curiosity, continuous learning, presentation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-16 md:py-24 border-t border-white/5">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-end justify-between gap-4">
+        <h2 class="text-2xl md:text-3xl font-bold">Projects</h2>
+        <a class="text-sm text-primary-300 hover:text-primary-200" href="#contact">Request case study →</a>
+      </div>
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+        <!-- Project 1 -->
+        <article class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+          <img alt="Phishing URL detector" class="w-full h-48 object-cover" src="https://images.unsplash.com/photo
